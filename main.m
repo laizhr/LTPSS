@@ -67,10 +67,11 @@ end
 
 
 ret_mean=mean(ret_total);
-SR=ret_mean/std(ret_total);
+rf_mean=mean(prod(1+reshape(rf(fwdix >= rollwin+3),fwdwin,[]),1)-1);
+SR=(ret_mean-rf_mean)/std(ret_total);
 
 Ftil_mean=mean(Ftil_total);
-SR_Ftil=Ftil_mean/std(Ftil_total);
+SR_Ftil=(Ftil_mean-rf_mean)/std(Ftil_total);
 
 stats= regstats(ret_total,[Ftil_total,FFfwd_total],'linear',{'rsquare','tstat','r','fstat'});
 IR= sharpe(stats.tstat.beta(1)+stats.r);

@@ -6,6 +6,8 @@ Zhao-Rong Lai, Haisheng Yang*, "Linear Trading Position with Sparse Spectrum", t
 
 `LTPSS_arxiv.pdf` is the entire conference paper including supplementary materials. Please read this file directly to better understand the whole content of this paper.
 
+For the first three principal portfolios in Table 4, the individual mean returns implied by Figure 3 are (0.002028, 0.003055, −0.000944) for MSCI and (−0.000451, 0.000262, 0.001421) for FOF.
+
 Usage: 
 
 1. Load return data from `25_Size_BM_1963.mat` and Fama-French five factors from `ff5daily.mat`.
